@@ -2,6 +2,86 @@ import type { Design } from "./model";
 import type { FormTemplateId } from "./formTemplates";
 
 const addedForms = {
+  moonford: {
+    layout: "medallion",
+    motif:
+      "M-4 -20a12 12 0 1 0 24 0a12 12 0 1 0 -24 0 M-50 7q22 -6 43 0t50 0 M-12 14h29m-23 5h15m-11 5h7",
+  },
+  inkridge: {
+    layout: "diagonal",
+    motif:
+      "M-53 19q12 -9 21 -26l9 6 10 -22 24 32 M-26 21l18 -14 9 3 19 -29 30 32 M-30 27q26 -6 52 -4",
+  },
+  butterflydream: {
+    layout: "corners",
+    motif:
+      "M-3 15Q-44 5 -39 -25Q-19 -30 -2 -2Q10 -29 37 -24Q41 -4 4 7Q32 4 24 21Q12 29 2 13Q-15 35 -27 20Q-30 11 -11 8 M-2 19l4 -25m-1 4 -6 -9m7 9 8 -8",
+  },
+  bamboopause: {
+    layout: "frieze",
+    motif:
+      "M-15 30l8 -62m-10 43 9 1m-6 -22 9 1 M6 29l16 -50 M10 12q21 -18 33 -14Q31 11 10 12 M-10 -8q-23 -1 -31 -17Q-22 -23 -10 -8",
+  },
+  kabirloom: {
+    layout: "frieze",
+    motif:
+      "M-40 -25v51m10 -51v51m10 -51v51m10 -51v51m10 -51v51m10 -51v51m10 -51v51m10 -51v51 M-52 10Q-18 -8 48 -11Q16 8 -52 10z M-12 2l23 -4",
+  },
+  saltlesson: {
+    layout: "medallion",
+    motif:
+      "M-33 0q3 27 33 27T33 0z M-30 2q13 -5 29 0t30 0 M-9 -17l4 -4 4 4 -4 4z M4 -11l3 -3 3 3 -3 3z M0 -29l3 -3 3 3 -3 3z",
+  },
+  monsoonletter: {
+    layout: "diagonal",
+    motif:
+      "M-45 1q-7 -14 10 -19q5 -19 25 -12q18 -12 31 6q24 -4 25 13q12 15 -9 16h-68q-12 0 -14 -4z M-20 13l-6 11m25 -9 -6 11m25 -10 -4 8",
+  },
+  palmfolio: {
+    layout: "corners",
+    motif:
+      "M-51 -13l98 -5 2 21 -98 5z M-48 12l98 -5v7l-98 5z M-27 -5a3 3 0 1 0 6 0a3 3 0 1 0 -6 0 M-24 -5q-13 30 -23 26 M-12 -6l43 -2m-43 7 35 -2",
+  },
+  mendedcuff: {
+    layout: "diagonal",
+    motif:
+      "M-48 -18l92 5 -3 35 -90 -7z M-43 -12l82 5 M-18 4l10 -8 7 12 10 -10 9 10 M-19 -2l5 8m5 -11 5 10m5 -6 4 9m4 -12 6 9",
+  },
+  nightshiftlamp: {
+    layout: "medallion",
+    motif:
+      "M-34 -19h22l7 19h-36z M-23 0v19m-10 1h20 M5 -9l2 21h29m-28 -4 -3 16m28 -12 4 12 M6 -9h5l2 15h19",
+  },
+  marginnotes: {
+    layout: "corners",
+    motif:
+      "M-42 -25l79 3 -2 49 -78 -4z M-28 -17l-2 32 M-21 -12l35 2m-35 5 27 2 M-23 6q8 -9 10 0t10 0t11 1 M-20 14q9 -4 17 0t19 0",
+  },
+  savedportion: {
+    layout: "frieze",
+    motif:
+      "M-47 7q43 29 94 0 M-42 6l12 -21 51 3 18 19 -16 -3 -9 8 -13 -6 -13 5 -13 -9z M-19 -12l-9 16m20 -15 -6 18m19 -17 -3 18m16 -16 2 13",
+  },
+  elementaltriangles: {
+    layout: "frieze",
+    motif:
+      "M-58 12l12 -23 12 23z M-27 12l12 -23 12 23z M-24 3h18 M4 -11h24L16 12z M35 -11h24L47 12z M38 -3h18",
+  },
+  starseal: {
+    layout: "medallion",
+    motif:
+      "M0 -34a34 34 0 1 1 0 68a34 34 0 1 1 0 -68z M0 -29l17 52 -44 -32h54L-17 23z",
+  },
+  threeprinciples: {
+    layout: "corners",
+    motif:
+      "M-46 -8a10 10 0 1 1 0 20a10 10 0 1 1 0 -20z M-56 2h20 M0 -19l12 21h-24z M0 2v19m-8 -7H8 M30 -21a10 10 0 0 0 20 0 M40 -11a9 9 0 1 1 0 18a9 9 0 1 1 0 -18z M40 7v16m-7 -7h14",
+  },
+  keysigil: {
+    layout: "diagonal",
+    motif:
+      "M-49 0l16 -18 16 18 -16 18z M-40 0l7 -8 7 8 -7 8z M-17 -3h65v14h-7V4h-7v10h-7V3h-44z",
+  },
   observatory: {
     layout: "corners",
     motif:

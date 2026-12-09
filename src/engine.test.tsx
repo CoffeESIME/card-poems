@@ -36,14 +36,18 @@ describe("ornamental library", () => {
       }
     expect(distinct.size).toBe(templates.length);
   });
-  it("exposes twenty-five collections with unique template IDs in both editions", () => {
+  it("exposes all collections with unique template IDs in both editions", () => {
     const classic = templates.filter((t) => templateEdition(t) === "classic");
     const proposed = templates.filter((t) => templateEdition(t) === "proposed");
-    expect(new Set(templates.map((t) => t.id)).size).toBe(185);
-    expect(classic).toHaveLength(106);
-    expect(proposed).toHaveLength(79);
-    expect(traditions).toHaveLength(25);
+    expect(new Set(templates.map((t) => t.id)).size).toBe(templates.length);
+    expect(classic).toHaveLength(114);
+    expect(proposed).toHaveLength(87);
+    expect(traditions).toHaveLength(29);
     const classicSizes: Record<string, number> = {
+      chinesepoetry: 2,
+      indianpoetry: 2,
+      maturelove: 2,
+      alchemy: 2,
       astronomy: 3,
       science: 3,
       celestial: 3,
@@ -62,6 +66,10 @@ describe("ornamental library", () => {
       absence: 4,
     };
     const proposedSizes: Record<string, number> = {
+      chinesepoetry: 2,
+      indianpoetry: 2,
+      maturelove: 2,
+      alchemy: 2,
       astronomy: 3,
       science: 3,
       celestial: 3,
@@ -288,9 +296,10 @@ describe("multi-plate text", () => {
     expect(layout.pages.flat().join("\n")).toBe(long.poem);
     expect(layoutText({ ...long, pagination: "single" }).pages).toHaveLength(1);
   });
-  it("renders every page without overflow in all templates and formats", () => {
-    for (const t of templates)
-      for (const format of ["square", "story", "portrait"] as const) {
+  it.each(["square", "story", "portrait"] as const)(
+    "renders every page without overflow in all %s templates",
+    (format) => {
+      for (const t of templates) {
         const d = {
           ...freshDesign(t.id),
           format,
@@ -307,7 +316,8 @@ describe("multi-plate text", () => {
           expect(html).toContain(`${page + 1} / ${layout.pages.length}`);
         }
       }
-  });
+    },
+  );
   it("hydrates older drafts with automatic pagination", () => {
     const { pagination, ...old } = freshDesign();
     expect(hydrateDesign(old).pagination).toBe("auto");
