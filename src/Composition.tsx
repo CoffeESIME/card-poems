@@ -14,6 +14,7 @@ import {
   type TextColors,
 } from "./photo";
 import { formFrames } from "./FormFrames";
+import { engravingFrames } from "./EngravingFrames";
 import { warFrames } from "./WarFrames";
 import { collectiveFrames } from "./CollectiveFrames";
 import { landscapeFrames } from "./LandscapeFrames";
@@ -719,6 +720,7 @@ export function Composition({
       );
   }
   const landscape =
+    engravingFrames(d, w, h) ??
     proposalFrames(d, id, w, h) ??
     formFrames(d, w, h) ??
     warFrames(d, w, h) ??

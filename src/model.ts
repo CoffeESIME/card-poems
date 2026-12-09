@@ -1,3 +1,4 @@
+import { engravingTemplates, type EngravingId } from "./engravingTemplates";
 import { formTemplates, formTraditions, type FormTemplateId } from "./formTemplates";
 import { variantTemplates, type VariantId } from "./variants";
 import { darkTemplates, type DarkTemplateId } from "./darkTemplates";
@@ -35,6 +36,7 @@ export type Tradition =
   | "french"
   | "wanderer";
 export type TemplateId =
+  | EngravingId
   | FormTemplateId
   | "offrule"
   | ProposalTemplateId
@@ -845,6 +847,7 @@ export const templates: Template[] = [
   },
   ...collectiveTemplates,
   ...formTemplates,
+  ...engravingTemplates,
   ...warTemplates,
   {
     id: "offrule",

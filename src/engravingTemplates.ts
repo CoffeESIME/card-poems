@@ -1,0 +1,576 @@
+export const engravingTemplates = [
+  {
+    id: "foxglovebells",
+    tradition: "flowers",
+    name: "Campanas de dedalera",
+    description: "Seis corolas cuelgan de una vara inclinada.",
+    edition: "proposed",
+    subtitle: "Estampa a dos tintas",
+    palette: {
+      name: "Brezo",
+      paper: "#f0e9df",
+      ornament: "#53394f",
+      detail: "#a14b78",
+      ink: "#362d36",
+    },
+    treatment: "vignette",
+    silhouette:
+      "M-110 33Q-54 33 43 -39 M-66 22Q-66 4 -93 -3Q-96 13 -66 22Z M-28 2Q-20 -16 -42 -22Q-49 -6 -28 2Z M-42 13q15 -8 24 4l5 14 -21 1z M-15 -3q14 -9 22 4l4 12 -17 1z M6 -18q14 -6 19 6l2 8 -16 -1z M25 -30q13 -4 17 7l-12 1z M39 -37q11 -12 17 -4l-10 7z",
+    detail:
+      "M-33 27l4 -5m2 7 3 -4 M-6 9l4 -5 M-91 31q-16 -14 -27 -8q9 11 27 8z",
+    mark: "M-5 0q5 -8 10 0q-5 4 -10 0z",
+  },
+  {
+    id: "nightcereus",
+    tradition: "flowers",
+    name: "Una flor a medianoche",
+    description: "Una corola clara se abre sobre un tallo de cactus.",
+    edition: "proposed",
+    subtitle: "Paisaje de borde",
+    palette: {
+      name: "Noche de cactus",
+      paper: "#1e3535",
+      ornament: "#a5c6ac",
+      detail: "#ffe6ab",
+      ink: "#f3ecd4",
+    },
+    treatment: "panorama",
+    silhouette:
+      "M-103 28q38 -29 77 -15l28 -12q-2 -25 -18 -38q23 7 31 27q7 -28 23 -35q2 19 -9 32q21 -18 45 -15q-9 16 -27 23q25 -7 41 1q-20 16 -48 13q15 11 21 23q-30 -3 -43 -24q-26 26 -74 26z",
+    detail:
+      "M-85 24q52 -24 95 -13 M15 7Q0 -3 -4 -16M17 7l10 -27M22 7l32 -18M21 10l32 8",
+    mark: "M-4 0h8M0 -4v8",
+  },
+  {
+    id: "seedparachutes",
+    tradition: "flowers",
+    name: "Herbario del viento",
+    description: "Un vilano se deshace y deja tres semillas en vuelo.",
+    edition: "classic",
+    subtitle: "Lámina de gabinete",
+    palette: {
+      name: "Tiza y salvia",
+      paper: "#e2e9d9",
+      ornament: "#3b5d50",
+      detail: "#907740",
+      ink: "#233d33",
+    },
+    treatment: "folio",
+    silhouette:
+      "M-79 42q7 -20 18 -37l4 2q-13 17 -17 36z M-61 7q-9 -5 -4 -11q5 -5 11 0q5 6 -7 11z M-61 1l-27 -12m26 12 -21 -25m23 25 -4 -34m5 34 14 -32m-12 33 23 -16m-23 18 24 -4",
+    detail:
+      "M-93 -15l5 4 1 -7m1 -10 4 5 4 -4m10 -8 5 4 4 -4m10 0 3 5 6 -1 M0 -15l9 12m-14 -17 5 5 7 -2 M39 -29l8 9m-15 -13 7 4 5 -6 M83 1l8 10m-16 -14 8 4 6 -6",
+    mark: "M-4 -3l4 3 4 -3m-4 3 3 5",
+  },
+  {
+    id: "kingfisherflash",
+    tradition: "birdlife",
+    name: "Relámpago de ribera",
+    description:
+      "Un martín pescador con pico de lanza corta la superficie del agua.",
+    edition: "proposed",
+    subtitle: "Paisaje de borde",
+    palette: {
+      name: "Azul de río",
+      paper: "#e1eeea",
+      ornament: "#285771",
+      detail: "#b16d38",
+      ink: "#213b45",
+    },
+    treatment: "panorama",
+    silhouette:
+      "M-106 12l43 -11q21 -29 47 -17q16 -12 28 -2l44 -2 -38 11q-4 15 -26 16l-29 14 -8 -7 -41 6 15 -9z",
+    detail:
+      "M-67 8q29 -17 48 -16q-17 15 -41 19z M4 -13h3 M25 24q28 -7 58 -1m-43 8 29 -2",
+    mark: "M-6 1q6 -4 12 0",
+  },
+  {
+    id: "owlwindow",
+    tradition: "birdlife",
+    name: "Los ojos del granero",
+    description: "Un disco facial claro emerge entre las vigas del granero.",
+    edition: "proposed",
+    subtitle: "Lámina de gabinete",
+    palette: {
+      name: "Roble nocturno",
+      paper: "#282c35",
+      ornament: "#ddc8a2",
+      detail: "#b98868",
+      ink: "#f8ecda",
+    },
+    treatment: "folio",
+    silhouette:
+      "M-64 35q4 -25 21 -43q-7 -23 17 -28q25 -7 40 10q14 14 4 34l-10 30z M-113 39l67 -10 74 4 71 -7 8 6 -82 8z",
+    detail:
+      "M-39 -16q5 -15 19 -9l6 6q11 -13 22 -6q12 12 -20 29q-26 -7 -27 -20z M-31 -15l9 2m13 -2 9 -3 M-17 -10l4 8 4 -10 M-33 10l-8 14m18 -12 -8 15",
+    mark: "M-6 2l6 -4 6 4",
+  },
+  {
+    id: "cranesrest",
+    tradition: "birdlife",
+    name: "Grullas en el humedal",
+    description: "Dos grullas de cuello largo descansan en un banco de arena.",
+    edition: "classic",
+    subtitle: "Estampa a dos tintas",
+    palette: {
+      name: "Arcilla de estero",
+      paper: "#efe6d8",
+      ornament: "#654c46",
+      detail: "#aa604a",
+      ink: "#42322e",
+    },
+    treatment: "vignette",
+    silhouette:
+      "M-95 13q16 -17 35 -10q16 6 15 -15q-3 -18 12 -19l14 4 -14 2q-8 1 -6 17q3 27 -36 27z M7 8q14 -13 31 -7q12 3 12 -11q1 -17 13 -16l11 4 -12 1q-7 1 -6 14q1 25 -33 24z",
+    detail:
+      "M-66 16l-5 23m12 -23 5 20 M25 17l-2 18m9 -20 6 18 M-104 37q27 -6 51 0m55 -1q23 -5 47 -1",
+    mark: "M-6 2l6 -4 6 4",
+  },
+  {
+    id: "basaltshore",
+    tradition: "wildscapes",
+    name: "La costa de basalto",
+    description: "Columnas escalonadas caen a un mar de espuma.",
+    edition: "proposed",
+    subtitle: "Lámina de gabinete",
+    palette: {
+      name: "Basalto",
+      paper: "#dce5e6",
+      ornament: "#344950",
+      detail: "#779fa0",
+      ink: "#23343b",
+    },
+    treatment: "folio",
+    silhouette:
+      "M-120 33v-25l16 -3v-16l17 3v-21l16 -5 12 4v12l13 -5 14 3v20l18 -3v17l17 -3v21z",
+    detail:
+      "M-105 7v24m17 -38v38m16 -64v67m13 -51v48m14 -48v45m14 -24v28 M13 23q16 -7 32 -2t35 0t38 -2m-92 12q17 -4 37 -1",
+    mark: "M-5 3l2 -6h5v6",
+  },
+  {
+    id: "terracetides",
+    tradition: "wildscapes",
+    name: "Terrazas de agua",
+    description: "Espejos de agua dibujan curvas en una ladera cultivada.",
+    edition: "proposed",
+    subtitle: "Estampa a dos tintas",
+    palette: {
+      name: "Tierra húmeda",
+      paper: "#e1e7d5",
+      ornament: "#4c6244",
+      detail: "#a17d46",
+      ink: "#283728",
+    },
+    treatment: "vignette",
+    silhouette:
+      "M-120 25Q-92 -30 -27 -31Q41 -35 67 -13Q31 -6 32 4Q76 0 119 20v12h-239z",
+    detail:
+      "M-111 21Q-80 -19 -30 -22Q13 -26 36 -16Q-24 -12 -46 5Q-56 12 -29 13Q21 8 46 11 M-93 28q30 -25 55 -31m-36 31q31 -14 71 -12t77 2 M7 26q53 -8 85 0",
+    mark: "M-7 2q6 -5 14 -2",
+  },
+  {
+    id: "icefjord",
+    tradition: "wildscapes",
+    name: "El fiordo azul",
+    description: "Una lengua de hielo flota entre dos paredes de roca.",
+    edition: "classic",
+    subtitle: "Paisaje de borde",
+    palette: {
+      name: "Hielo polar",
+      paper: "#203647",
+      ornament: "#bddae5",
+      detail: "#89b8b1",
+      ink: "#eef6f3",
+    },
+    treatment: "panorama",
+    silhouette:
+      "M-119 28v-58l28 9 18 21 22 12 19 16z M-24 17l14 -20 28 -9 17 17 19 10 -13 9 -59 -1z M72 17l18 -18 15 -25 14 -9v54z",
+    detail:
+      "M-14 16l8 -15 24 -12 -10 21 18 3 M-89 -13l15 24 M-44 32q27 -5 53 -1t53 -1",
+    mark: "M-6 3l5 -6 6 4",
+  },
+  {
+    id: "foxsnow",
+    tradition: "wildmammals",
+    name: "Zorro sobre nieve",
+    description: "Un zorro avanza con la cola baja sobre una pendiente blanca.",
+    edition: "proposed",
+    subtitle: "Estampa a dos tintas",
+    palette: {
+      name: "Nieve y óxido",
+      paper: "#f3ede3",
+      ornament: "#94492f",
+      detail: "#6a7880",
+      ink: "#393631",
+    },
+    treatment: "vignette",
+    silhouette:
+      "M-108 13q27 -23 55 -12q14 -17 40 -11l19 3 12 -15 5 9 11 -8 1 12 16 9 -19 9 -17 -2 -14 20 -6 -1 6 -18 -34 1 -13 18 -7 -2 9 -19q-28 17 -64 -3z",
+    detail: "M-96 12l15 -7 -4 7 12 -4 M27 -5h3 M34 31l30 -4m10 -1 24 -3",
+    mark: "M-5 0l3 -2m3 4 4 -2",
+  },
+  {
+    id: "antlerwood",
+    tradition: "wildmammals",
+    name: "El bosque en la cornamenta",
+    description:
+      "Un ciervo alza la cabeza y las astas se confunden con las ramas.",
+    edition: "proposed",
+    subtitle: "Paisaje de borde",
+    palette: {
+      name: "Bosque de cobre",
+      paper: "#31362d",
+      ornament: "#d0ba8b",
+      detail: "#bc8567",
+      ink: "#f5ecd8",
+    },
+    treatment: "panorama",
+    silhouette:
+      "M-21 38l9 -32 -17 -13 20 5 10 -5 19 2 18 -6 -9 13 -12 3 -6 33z M-4 -6l-21 -19 -5 -16 9 14 -1 -16 5 20 14 10 -4 -20 9 24z M9 -6l16 -16 4 -17 2 13 13 -11 -12 16 19 -5 -23 11z",
+    detail:
+      "M3 0l6 1m-14 11 -5 16 M-99 29q25 -30 45 -25m-28 8 -7 -11m17 4 2 -14 M60 25q19 -22 45 -28",
+    mark: "M-5 5l10 -10m-6 6 -1 -6",
+  },
+  {
+    id: "otterwake",
+    tradition: "wildmammals",
+    name: "La nutria y su estela",
+    description: "La cabeza de una nutria asoma tras la curva de su lomo.",
+    edition: "classic",
+    subtitle: "Lámina de gabinete",
+    palette: {
+      name: "Junco y turba",
+      paper: "#dde8e2",
+      ornament: "#445d50",
+      detail: "#a07b50",
+      ink: "#273b33",
+    },
+    treatment: "folio",
+    silhouette:
+      "M-108 16q21 4 36 -6q21 -19 58 -9q14 4 24 -1q-1 -10 7 -13q6 -4 10 2q12 -4 20 4l8 6 11 4 -10 8 -50 2q-32 11 -68 9q-27 0 -46 -6z",
+    detail: "M32 -4h4m13 5 17 -3m-14 7 20 2 M-97 27q37 8 66 -1m48 -4 58 -2",
+    mark: "M-7 2q5 -5 14 -2",
+  },
+  {
+    id: "catblinds",
+    tradition: "catsdogs",
+    name: "Gato entre persianas",
+    description: "Las lamas se interrumpen donde aparece la silueta del gato.",
+    edition: "proposed",
+    subtitle: "Paisaje de borde",
+    palette: {
+      name: "Sol de siesta",
+      paper: "#eee1c6",
+      ornament: "#51483f",
+      detail: "#b1844c",
+      ink: "#332f28",
+    },
+    treatment: "panorama",
+    silhouette:
+      "M-103 -31h77v5h-77z M-103 -13h60v5h-60z M-103 5h50v5h-50z M-34 33q-7 -20 6 -34l-1 -23 14 11 16 -2 11 -12 2 24q7 15 -6 22l6 14z M-30 32q-33 4 -34 -12q0 -8 7 -8q-4 13 23 11z",
+    detail: "M-14 -4l6 2m9 -2 5 -2 M9 4l17 -5M8 8l17 2 M32 29h74",
+    mark: "M-7 0h14",
+  },
+  {
+    id: "rainwalk",
+    tradition: "catsdogs",
+    name: "Paseo con lluvia",
+    description:
+      "Un perro levanta el hocico hacia la lluvia que cae sobre la acera.",
+    edition: "proposed",
+    subtitle: "Lámina de gabinete",
+    palette: {
+      name: "Asfalto azul",
+      paper: "#293f4b",
+      ornament: "#d8c7a7",
+      detail: "#85b4b7",
+      ink: "#f3eddf",
+    },
+    treatment: "folio",
+    silhouette:
+      "M-86 -9q11 13 29 12q24 -13 47 -3l14 -13 5 -14 10 11 12 2 12 -5 -5 12 -16 8 -9 11 -5 17h-6l2 -20 -30 2 -14 19 -6 -1 9 -22q-35 7 -49 -16z",
+    detail:
+      "M-80 -28l-7 11m28 -18 -8 13m27 -8 -8 12m96 -13 -9 15m26 -9 -6 11 M-76 30q16 -2 34 1m55 3 59 -2",
+    mark: "M-3 5l6 -10",
+  },
+  {
+    id: "sharedstep",
+    tradition: "catsdogs",
+    name: "El escalón tibio",
+    description:
+      "Un gato y un perro descansan en extremos distintos del mismo peldaño.",
+    edition: "classic",
+    subtitle: "Estampa a dos tintas",
+    palette: {
+      name: "Cal y terracota",
+      paper: "#efdecc",
+      ornament: "#825c49",
+      detail: "#ab784b",
+      ink: "#42332e",
+    },
+    treatment: "vignette",
+    silhouette:
+      "M-89 13q-16 -2 -16 -12q2 -12 17 -13l8 -11 5 10 9 -6 3 13q-2 9 -10 12q15 -3 17 6z M13 10q0 -17 19 -20q21 -4 31 8q6 -9 18 -6l11 9 12 1q2 9 -13 10z",
+    detail: "M-111 18h221v8H-90v8h-30 M-87 -1q-12 12 10 9m145 -13q-5 12 4 12",
+    mark: "M-7 3v-5h14",
+  },
+  {
+    id: "oilwick",
+    tradition: "christian",
+    name: "Mientras arde la mecha",
+    description:
+      "Una lámpara de barro ilumina la cabecera con un pequeño halo.",
+    edition: "proposed",
+    subtitle: "Lámina de gabinete",
+    palette: {
+      name: "Barro y llama",
+      paper: "#322d33",
+      ornament: "#d0ac85",
+      detail: "#f0cf84",
+      ink: "#f9ebd8",
+    },
+    treatment: "folio",
+    silhouette:
+      "M-54 6q20 7 46 -1l32 -7 24 6 -15 9q-12 20 -41 21q-34 0 -46 -28z M-43 8q-28 -23 -42 -8q-8 18 28 23l6 -6q-28 -3 -26 -12q5 -10 34 10z",
+    detail:
+      "M28 0q-8 -15 4 -26q3 -4 3 -11q11 12 3 23q-7 7 -6 15z M-20 15q16 4 31 -2 M45 -17l10 -3m-16 -8 5 -8",
+    mark: "M-5 2q5 -7 10 0",
+  },
+  {
+    id: "netshore",
+    tradition: "christian",
+    name: "Redes en la orilla",
+    description: "Una red recogida cuelga de dos postes junto al agua.",
+    edition: "proposed",
+    subtitle: "Estampa a dos tintas",
+    palette: {
+      name: "Lago y cuerda",
+      paper: "#e0ebe6",
+      ornament: "#3f625b",
+      detail: "#9b7854",
+      ink: "#263c38",
+    },
+    treatment: "vignette",
+    silhouette:
+      "M-99 26l6 -60 4 1 -5 60z M61 23l7 -51 4 1 -6 52z M-90 -25Q-22 13 67 -19Q6 42 -47 20Q-77 10 -90 -25z",
+    detail:
+      "M-83 -19l38 37m-20 -30 53 36m-24 -30 56 24m-26 -22 43 12 M-74 -1l15 -9m-1 21 31 -15m-8 23 49 -24m-13 24 42 -26 M-98 32q55 -6 90 1",
+    mark: "M-5 0l5 -4 5 4 -5 4z",
+  },
+  {
+    id: "livingvine",
+    tradition: "christian",
+    name: "La vid y sus sarmientos",
+    description:
+      "Racimos oscuros cuelgan de una rama de vid que cruza el borde.",
+    edition: "classic",
+    subtitle: "Paisaje de borde",
+    palette: {
+      name: "Hoja y uva",
+      paper: "#e9e4d9",
+      ornament: "#59593b",
+      detail: "#89556d",
+      ink: "#36382b",
+    },
+    treatment: "panorama",
+    silhouette:
+      "M-111 5Q-56 -9 3 0T110 -19l-1 5Q55 13 1 5T-111 10z M-71 -1l-22 -13 15 -1 -5 -16 17 10 7 -14 4 21 12 -5 -10 19z M38 0l5 -18 7 8 14 -18 -2 16 16 -4 -12 15z",
+    detail:
+      "M-23 4q-8 9 -5 14 M-33 17a6 6 0 1 0 12 0a6 6 0 1 0 -12 0 M-21 18a6 6 0 1 0 12 0a6 6 0 1 0 -12 0 M-27 28a6 6 0 1 0 12 0a6 6 0 1 0 -12 0 M71 -5q18 17 26 3q2 -9 -6 -7",
+    mark: "M-6 2q0 -7 12 -5q-3 7 -12 5z",
+  },
+  {
+    id: "votivewax",
+    tradition: "catholic",
+    name: "Velas de promesa",
+    description:
+      "Tres cirios de alturas distintas recortan su cera contra la penumbra.",
+    edition: "proposed",
+    subtitle: "Estampa a dos tintas",
+    palette: {
+      name: "Cera y ciruela",
+      paper: "#302934",
+      ornament: "#e3c49c",
+      detail: "#ed9f68",
+      ink: "#fbebda",
+    },
+    treatment: "vignette",
+    silhouette:
+      "M-46 32V-4q9 4 18 0v36z M-16 32v-47q11 4 22 0v47z M19 32V5q9 4 18 0v27z M-54 34h99v4h-99z",
+    detail:
+      "M-37 -7q-8 -7 1 -18q8 12 -1 18z M-5 -18q-10 -8 1 -22q9 14 -1 22z M28 2q-8 -7 1 -19q8 13 -1 19z M-11 -10v15q4 6 5 -3m-35 1v9",
+    mark: "M0 -5q6 8 0 10q-5 -3 0 -10z",
+  },
+  {
+    id: "cloisterlight",
+    tradition: "catholic",
+    name: "Luz en el claustro",
+    description:
+      "La luz entra a través de una galería de arcos de medio punto.",
+    edition: "proposed",
+    subtitle: "Paisaje de borde",
+    palette: {
+      name: "Piedra de miel",
+      paper: "#efe4cc",
+      ornament: "#876a4b",
+      detail: "#b3935f",
+      ink: "#41362d",
+    },
+    treatment: "panorama",
+    silhouette:
+      "M-114 32v-61h228v61h-9V0a21 22 0 0 0 -42 0v32H50V0a21 22 0 0 0 -42 0v32H-6V0a21 22 0 0 0 -42 0v32h-14V0a21 22 0 0 0 -42 0v32z",
+    detail:
+      "M-116 -34h232 M-108 33l-9 6m67 -6 -15 6m69 -6 -13 6m69 -6 -12 6 M-108 2h9m37 0h16m39 0H9m41 0h16",
+    mark: "M-5 4v-4a5 5 0 0 1 10 0v4",
+  },
+  {
+    id: "pilgrimshell",
+    tradition: "catholic",
+    name: "Concha del peregrino",
+    description: "Los surcos de una vieira convergen en el extremo del camino.",
+    edition: "classic",
+    subtitle: "Lámina de gabinete",
+    palette: {
+      name: "Azul de peregrino",
+      paper: "#dce7eb",
+      ornament: "#3e6072",
+      detail: "#ac8454",
+      ink: "#263b47",
+    },
+    treatment: "folio",
+    silhouette:
+      "M-6 29l-34 -37q-8 -11 2 -14q0 -12 12 -10q6 -10 16 -6q9 -8 17 0q12 -6 18 4q13 0 13 12q11 3 5 15L8 29l5 7h-24z",
+    detail:
+      "M0 26l-32 -43m32 40 -23 -52m24 51 -10 -55m11 55 6 -55m-4 55 19 -50m-16 52 30 -41 M-118 28q31 -21 60 -8m109 3 58 -13",
+    mark: "M-5 2l3 -4 6 1",
+  },
+  {
+    id: "almsround",
+    tradition: "buddhist",
+    name: "El cuenco de la mañana",
+    description: "Un cuenco de limosnas descansa sobre un pliegue de tela.",
+    edition: "proposed",
+    subtitle: "Paisaje de borde",
+    palette: {
+      name: "Azafrán y pizarra",
+      paper: "#e8e1d3",
+      ornament: "#474b4c",
+      detail: "#ac7036",
+      ink: "#333434",
+    },
+    treatment: "panorama",
+    silhouette:
+      "M-53 -10q53 -10 106 0q0 39 -49 42q-51 2 -57 -42z M-85 28l32 -8 15 13 71 -2 25 -10 31 10 -56 7 -81 2z",
+    detail: "M-47 -10q47 8 94 0 M-40 2q6 17 23 21 M-79 31l29 -3m100 0 18 2",
+    mark: "M-6 -2q6 9 12 0",
+  },
+  {
+    id: "stupahill",
+    tradition: "buddhist",
+    name: "Estupa en la colina",
+    description: "Una cúpula y su aguja escalonada se levantan sobre la loma.",
+    edition: "proposed",
+    subtitle: "Lámina de gabinete",
+    palette: {
+      name: "Piedra roja",
+      paper: "#f0dfca",
+      ornament: "#815246",
+      detail: "#a8763d",
+      ink: "#46332e",
+    },
+    treatment: "folio",
+    silhouette:
+      "M-112 32q41 -9 64 -8v-5h9v-7h9q2 -27 28 -30v-6h-5v-5H8v5H4v6q27 3 31 30h8v7h10v5q29 1 59 8z M0 -29l2 -13 2 13z",
+    detail:
+      "M-38 14h79m-85 8h94 M-20 9q0 -18 17 -24 M-6 -31H9m-13 -4h10 M-93 33l35 -4",
+    mark: "M-6 3h12m-10 -3h8m-6 -3h4",
+  },
+  {
+    id: "lotusmirror",
+    tradition: "buddhist",
+    name: "Loto sobre agua quieta",
+    description: "Los pétalos se abren en capas sobre una sola línea de agua.",
+    edition: "classic",
+    subtitle: "Estampa a dos tintas",
+    palette: {
+      name: "Agua de jade",
+      paper: "#233f3c",
+      ornament: "#c3d3ae",
+      detail: "#d6a798",
+      ink: "#f4efdf",
+    },
+    treatment: "vignette",
+    silhouette:
+      "M0 17q-32 4 -53 -20q24 -4 39 7q-16 -17 -12 -32q15 5 23 17q-1 -17 6 -28q12 14 10 29q7 -13 24 -19q1 19 -16 33q22 -12 39 -7Q42 18 0 17z",
+    detail:
+      "M-44 0q18 10 39 14m-16 -35q10 16 20 26m3 -33q7 23 1 38m27 -31L11 9 M-83 23q34 -4 72 0t86 -2 M-31 30q28 4 53 0",
+    mark: "M-6 1q5 -6 12 0q-5 4 -12 0z",
+  },
+  {
+    id: "waterink",
+    tradition: "martialarts",
+    name: "Agua sin molde",
+    description:
+      "Una ola de tinta rompe en una hoja oscura, en homenaje a Bruce Lee.",
+    edition: "proposed",
+    subtitle: "Lámina de gabinete",
+    palette: {
+      name: "Negro y ámbar",
+      paper: "#282727",
+      ornament: "#e6bf73",
+      detail: "#ad9983",
+      ink: "#f8efde",
+    },
+    treatment: "folio",
+    silhouette:
+      "M-118 20Q-65 33 -36 -3Q-2 -46 37 -29Q53 -22 46 -9Q33 -26 18 -13Q-1 5 28 16Q63 29 117 9Q80 42 21 31Q-12 27 -13 10Q-47 40 -118 28z",
+    detail:
+      "M-92 23q41 6 69 -28q22 -26 47 -22 M35 21q32 10 64 -2 M48 -20l10 4m-4 -16 9 4",
+    mark: "M-7 2q8 -7 14 -2",
+  },
+  {
+    id: "hakama",
+    tradition: "martialarts",
+    name: "Pliegues del hakama",
+    description:
+      "La cintura anudada y los pliegues de un hakama recuerdan la práctica del aikido.",
+    edition: "proposed",
+    subtitle: "Estampa a dos tintas",
+    palette: {
+      name: "Índigo y lino",
+      paper: "#e9e6dd",
+      ornament: "#384765",
+      detail: "#9a7959",
+      ink: "#293245",
+    },
+    treatment: "vignette",
+    silhouette:
+      "M-27 -29h53l-3 13 21 46 -37 4 -9 -19 -8 19 -39 -5 21 -45z M-18 -26l-22 -9 -3 5 17 13 23 -7 31 14 13 -4 -30 -14z",
+    detail:
+      "M-17 -14l-17 41m24 -41 -9 43m17 -44 1 26m7 -24 12 43m-4 -44 15 41 M-27 -17h50",
+    mark: "M-5 -3l10 6m-10 0 10 -6",
+  },
+  {
+    id: "dojodawn",
+    tradition: "martialarts",
+    name: "Antes de abrir el dōjō",
+    description: "Un umbral vacío recibe la luz oblicua de la mañana.",
+    edition: "classic",
+    subtitle: "Paisaje de borde",
+    palette: {
+      name: "Madera y cal",
+      paper: "#e6e2d5",
+      ornament: "#605347",
+      detail: "#9d764f",
+      ink: "#38332d",
+    },
+    treatment: "panorama",
+    silhouette:
+      "M-95 31v-61h155v61h-8v-53H-86v53z M-83 -20h46v46h-46z M16 -20h34v46H16z M-105 29h179v5h-179z",
+    detail:
+      "M-67 -18v43m15 -43v43m-30 -30h42m-42 15h42 M32 -18v43M18 -6h30m-30 16h30 M-32 34l-19 7m66 -7 -8 7 M76 22l31 -10",
+    mark: "M-6 3h12m-9 -5h6",
+  },
+] as const;
+
+export type EngravingId = (typeof engravingTemplates)[number]["id"];

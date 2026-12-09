@@ -30,6 +30,8 @@ import {
   X,
 } from "lucide-react";
 import { Composition } from "./Composition";
+import { FrameHistory } from "./FrameHistory";
+import { recordExport } from "./usage";
 import {
   changeTemplate,
   dimensions,
@@ -267,6 +269,7 @@ function PhotoControls({
 }
 
 export default function App() {
+  const [usageRevision, setUsageRevision] = useState(0);
   const [design, setDesign] = useState<Design>(() =>
     hydrateDesign(readLocal(keys.draft, null)),
   );
@@ -433,9 +436,14 @@ export default function App() {
       }
       if (files.length > 1) download(await zipImages(files), names.archive);
       else download(files[0].blob, files[0].name);
+      let usageNotice = "";
+      if (design.backgroundMode === "frame") {
+        try { recordExport(localStorage, design.template); setUsageRevision(n => n + 1); }
+        catch { usageNotice = " El navegador no pudo guardar este uso."; }
+      }
       setExportOpen(false);
       notify(
-        `${all ? pageCount : 1} lámina(s) en ${format.toUpperCase()} lista(s).`,
+        `${all ? pageCount : 1} lámina(s) en ${format.toUpperCase()} lista(s).${usageNotice}`,
       );
     } catch (e) {
       notify(
@@ -569,8 +577,11 @@ export default function App() {
           </span>
         </span>
       </div>
+      <nav className="mobile-sections" aria-label="Secciones del taller">
+        <a href="#marcos">Marcos</a><a href="#lienzo">Lienzo</a><a href="#ajustes">Ajustes</a>
+      </nav>
       <main className="workspace">
-        <aside className="library panel">
+        <aside id="marcos" className="library panel">
           <div className="panel-heading">
             <h2>Fondo de la lámina</h2>
           </div>
@@ -647,25 +658,14 @@ export default function App() {
                   <small>Nuevas formas</small>
                 </button>
               </div>
-              <SectionLabel>ESTILO Y TRADICIÓN</SectionLabel>
-              <div
-                className="traditions"
-                role="tablist"
-                aria-label="Estilo y tradición"
-              >
-                {traditions.map((t) => (
-                  <button
-                    role="tab"
-                    aria-selected={tradition === t.id}
-                    key={t.id}
-                    className={tradition === t.id ? "active" : ""}
-                    onClick={() => setTradition(t.id)}
-                  >
-                    <span>{t.mark}</span>
-                    {t.label}
-                  </button>
-                ))}
-              </div>
+              <label className="tradition-select">Estilo y tradición
+                <select value={tradition} onChange={e => setTradition(e.target.value as Tradition)}>
+                  {traditions.map(t => <option key={t.id} value={t.id}>{t.label}</option>)}
+                </select>
+              </label>
+              <FrameHistory current={template} revision={usageRevision} onSelect={t => {
+                setDesign(d => changeTemplate(d, t)); setEdition(templateEdition(t)); setTradition(t.tradition);
+              }} />
               <div className="collection-caption">
                 <span>
                   {traditions.find((t) => t.id === tradition)!.region}
@@ -771,7 +771,7 @@ export default function App() {
             </>
           )}
         </aside>
-        <section className="studio" aria-label="Lienzo de composición">
+        <section id="lienzo" className="studio" aria-label="Lienzo de composición">
           <div className="studio-toolbar">
             <div className="format-select">
               <select
@@ -926,7 +926,7 @@ export default function App() {
             <span>✧</span> Cada palabra encuentra su lugar.
           </p>
         </section>
-        <aside className="inspector panel">
+        <aside id="ajustes" className="inspector panel">
           <div
             className="inspector-tabs"
             role="tablist"

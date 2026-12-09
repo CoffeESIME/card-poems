@@ -40,19 +40,19 @@ describe("ornamental library", () => {
     const classic = templates.filter((t) => templateEdition(t) === "classic");
     const proposed = templates.filter((t) => templateEdition(t) === "proposed");
     expect(new Set(templates.map((t) => t.id)).size).toBe(templates.length);
-    expect(classic).toHaveLength(123);
-    expect(proposed).toHaveLength(96);
+    expect(classic).toHaveLength(132);
+    expect(proposed).toHaveLength(114);
     expect(traditions).toHaveLength(38);
     const classicSizes: Record<string, number> = {
-      flowers: 1,
-      birdlife: 1,
-      wildscapes: 1,
-      wildmammals: 1,
-      catsdogs: 1,
-      christian: 1,
-      catholic: 1,
-      buddhist: 1,
-      martialarts: 1,
+      flowers: 2,
+      birdlife: 2,
+      wildscapes: 2,
+      wildmammals: 2,
+      catsdogs: 2,
+      christian: 2,
+      catholic: 2,
+      buddhist: 2,
+      martialarts: 2,
       chinesepoetry: 2,
       indianpoetry: 2,
       maturelove: 2,
@@ -75,15 +75,15 @@ describe("ornamental library", () => {
       absence: 4,
     };
     const proposedSizes: Record<string, number> = {
-      flowers: 1,
-      birdlife: 1,
-      wildscapes: 1,
-      wildmammals: 1,
-      catsdogs: 1,
-      christian: 1,
-      catholic: 1,
-      buddhist: 1,
-      martialarts: 1,
+      flowers: 3,
+      birdlife: 3,
+      wildscapes: 3,
+      wildmammals: 3,
+      catsdogs: 3,
+      christian: 3,
+      catholic: 3,
+      buddhist: 3,
+      martialarts: 3,
       chinesepoetry: 2,
       indianpoetry: 2,
       maturelove: 2,

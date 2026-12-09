@@ -4,7 +4,7 @@ import { wrapPoem, paginateLines } from "./text";
 import { formClearance } from "./formTemplates";
 import { proposalClearance } from "./proposalTemplates";
 export function readingInset(d: Design) {
-  const clearance = {
+  const clearance: Partial<Record<Design["template"], number>> = {
     ...proposalClearance,
     ...formClearance,
     offrule: 95,
@@ -92,10 +92,11 @@ export function readingInset(d: Design) {
     walking: 170,
     fieldnotes: 165,
     woodland: 190,
-  }[d.template];
+  };
+  const frameClearance = clearance[d.template] ?? 185;
   return Math.min(
     330,
-    Math.max(155, d.margin + (d.backgroundMode === "photo" ? 100 : clearance)) +
+    Math.max(155, d.margin + (d.backgroundMode === "photo" ? 100 : frameClearance)) +
       d.innerMargin,
   );
 }

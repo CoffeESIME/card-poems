@@ -1,6 +1,6 @@
 # Folio · Taller de palabras
 
-Editor local para componer máximas, frases y poemas con 85 marcos vectoriales en dieciocho colecciones, entre ellas Guerra y testimonio, Revuelta y derechos, Obreros y máquinas y Descanso y gozo. React + TypeScript + Vite. Sin cuentas, backend, imágenes remotas ni servicios obligatorios durante el uso.
+Editor de poesía con un catálogo de marcos vectoriales, biblioteca local y sincronización opcional del historial de marcos.
 
 ## Iniciar
 
@@ -33,7 +33,21 @@ En **Fondo de la lámina**, elige **Marco** para usar la biblioteca ornamental o
 6. **Exportar** descarga PNG, SVG o JPEG. El nombre del archivo usa el título visible o, si no lo hay, las primeras palabras del contenido; después recurre al nombre de biblioteca. Incluye fecha y hora local, un código aleatorio por exportación y las dimensiones para distinguir descargas repetidas. Las series comparten ese identificador en el ZIP y sus láminas numeradas. Las guías nunca aparecen en la exportación. El SVG incluye las fuentes necesarias y conserva el texto como texto vectorial editable.
 7. **Guardar composición** añade el diseño a **Mis composiciones**, donde puedes nombrarlo, duplicarlo y volver a editarlo. **Guardar marco y paleta** crea un preset personal.
 
-El borrador se guarda automáticamente. La biblioteca y los presets usan `localStorage`, con claves versionadas `folio:*:v1`. Borrar los datos del navegador borra estos diseños. Exporta las imágenes que quieras conservar fuera del navegador. No hay sincronización entre dispositivos.
+El borrador se guarda automáticamente. Las composiciones, fotos y paletas se conservan en el navegador. En **Explorar marcos e historial** puedes elegir marcos de la misma colección, con temas compartidos o de otra temática. **Más usados** ordena los marcos exportados y **Menos usados** incluye los que tienen cero exportaciones. Cada descarga de un marco suma un uso, aunque sea un ZIP de varias láminas. El registro empieza al instalar esta versión.
+
+### Historial personal entre dispositivos
+
+El servidor opcional sirve la compilación y guarda los usos en SQLite. Requiere Node 22.13 o posterior. En PowerShell:
+
+```powershell
+npm run build
+$env:FOLIO_SYNC_KEY = Read-Host 'Clave personal de al menos 16 caracteres'
+npm run personal
+```
+
+El servidor escucha en `127.0.0.1:4174`. Para acceder desde otras redes, coloca el servidor detrás de un proxy HTTPS o un túnel HTTPS privado que reenvíe a ese puerto. Abre la misma URL en el móvil y en escritorio. En **Explorar marcos e historial → Sincronizar dispositivos** introduce la misma clave en ambos. Solo se envían el identificador del marco y un identificador único por exportación. La sincronización se reintenta al recuperar conexión, volver a la pestaña y cada minuto mientras el taller está visible.
+
+Mantén el servidor encendido y conserva su directorio `data/` en almacenamiento persistente. Puedes cambiar la ruta de la base con `FOLIO_DB` y el puerto con `PORT`. En el alojamiento estático el historial funciona localmente.
 
 Por defecto, los textos largos se reparten automáticamente en dos o más láminas al tamaño de letra elegido. El cálculo considera la fuente, el formato, los márgenes, el título, la autoría y los saltos de línea. Prefiere cortes de estrofa o de oración cuando caben, y conserva todas las líneas. Las flechas del lienzo permiten revisar cada lámina. Exportar una serie descarga un ZIP con imágenes numeradas en PNG, JPEG o SVG; también puedes descargar la lámina actual como PNG. La opción **Ajustar a una sola lámina** conserva el comportamiento de reducción de letra. Si aun así el texto no cabe, se bloquea la exportación para evitar recortes. Las guías sociales son orientativas: las interfaces de las plataformas pueden variar.
 

@@ -4,6 +4,7 @@
   "private": true,
   "type": "module",
   "scripts": {
+    "personal": "node server/personal.mjs",
     "dev": "vite --host 127.0.0.1 --port 5173 --strictPort",
     "build": "tsc -b && vite build",
     "test": "vitest run",
