@@ -2,6 +2,96 @@ import type { Design } from "./model";
 import type { FormTemplateId } from "./formTemplates";
 
 const addedForms = {
+  poppyveil: {
+    layout: "corners",
+    motif:
+      "M-9 29Q2 11 1 -4Q-26 2 -29 -24Q-11 -31 1 -14Q10 -34 30 -25Q27 -2 1 -4 M-4 -7q5 -6 10 -1 M-6 19q-13 -17 -25 -13q7 14 25 13",
+  },
+  irisfold: {
+    layout: "diagonal",
+    motif:
+      "M0 29V0Q-16 -21 -5 -33Q5 -25 3 -7Q10 -30 22 -28Q22 -11 7 -1Q32 -15 35 2Q24 10 8 3Q20 23 4 17L0 5Q-12 22 -28 12Q-32 -1 -4 -2",
+  },
+  reedsheron: {
+    layout: "diagonal",
+    motif:
+      "M-40 12Q-20 -8 0 -3Q13 -2 10 -14Q8 -28 21 -29l15 4 -14 3q-7 2 -4 12q5 23 -22 23z M-6 13l-3 20h-9m18 -20 3 17h9",
+  },
+  swallowturn: {
+    layout: "frieze",
+    motif:
+      "M-50 -23Q-21 -20 1 -4Q15 -14 40 -27Q25 -5 12 0l10 1 -10 4Q7 9 -3 7l-32 22 15 -20 -20 5 26 -13Q-33 -2 -50 -23z",
+  },
+  dunewind: {
+    layout: "frieze",
+    motif:
+      "M-55 18Q-20 12 -1 -16Q15 -7 55 17 M-1 -16q5 19 31 29 M-51 24q22 -9 39 -7m19 5 36 3",
+  },
+  gorgewater: {
+    layout: "corners",
+    motif:
+      "M-52 -22h21v10h13v13h9v18 M52 -26H27v17H17V2H9v12 M-6 5q14 4 0 10t12 14 M-49 -4h15m63 -1h17",
+  },
+  harewatch: {
+    layout: "diagonal",
+    motif:
+      "M-38 18q-6 -16 4 -25q12 -13 28 -3l10 3q-5 -21 0 -31q8 0 11 24q4 -22 10 -23q4 11 -3 27q15 7 12 17l-13 4 -7 10h-51z M-22 12q13 -12 16 4",
+  },
+  whaletide: {
+    layout: "medallion",
+    motif:
+      "M0 23q-4 -18 -19 -20q-18 -3 -29 -24q30 0 48 19q17 -20 48 -19q-9 18 -26 23Q6 4 3 23 M-36 26q13 -4 23 0m17 2q12 -4 29 -2",
+  },
+  sillcat: {
+    layout: "corners",
+    motif:
+      "M-48 24h96 M-19 21q-5 -17 7 -28l-1 -18 10 8 13 -1 9 -9 1 18q2 11 -8 16q7 8 9 14 M-17 20q-27 1 -19 -13q4 -6 8 -2q-4 8 13 6 M0 -5h2m8 -1h2",
+  },
+  sleepinghound: {
+    layout: "diagonal",
+    motif:
+      "M-45 14q-4 -22 18 -28q22 -7 39 9q14 -8 24 2l8 11h10q1 8 -17 8h-75q-12 0 -13 -8q9 5 17 3 M17 -4q-8 17 1 18q9 0 8 -14 M-18 9q17 -9 29 4m22 -10 4 1",
+  },
+  mustardseed: {
+    layout: "diagonal",
+    motif:
+      "M-31 18a3 3 0 1 0 6 0a3 3 0 1 0 -6 0 M-7 25Q3 8 16 -22 M2 9Q-20 8 -23 -8Q-7 -10 2 9 M9 -6Q26 -24 39 -18Q32 -3 9 -6 M14 -18q-12 -4 -10 -15q11 3 10 15",
+  },
+  breadtable: {
+    layout: "frieze",
+    motif:
+      "M-48 10q-1 -26 32 -28l8 9 -5 6 6 6 -8 10q-19 5 -33 -3z M5 11l6 -9 -5 -6 5 -5 -5 -9q34 -2 40 23q-8 11 -41 6z M-34 -1l5 -9m6 10 6 -10 M21 -5l5 -7",
+  },
+  chapelrose: {
+    layout: "medallion",
+    motif:
+      "M-32 0a32 32 0 1 0 64 0a32 32 0 1 0 -64 0 M0 -7Q-15 -30 0 -28Q15 -30 0 -7Q19 -33 21 -20Q31 -11 7 -2Q35 -13 28 0Q34 12 7 3Q33 17 21 21Q14 31 3 7Q14 34 0 28Q-14 34 -3 7Q-17 32 -21 21Q-32 15 -7 3Q-34 13 -28 0Q-35 -13 -7 -2Q-32 -15 -21 -21Q-15 -32 0 -7z",
+  },
+  rosarybeads: {
+    layout: "corners",
+    motif:
+      "M-38 -17q36 32 68 -3 M0 0v17m0 -5v18m-7 -11H7 M-32 -12a4 4 0 1 0 8 0a4 4 0 1 0 -8 0 M-18 -5a4 4 0 1 0 8 0a4 4 0 1 0 -8 0 M-4 -2a4 4 0 1 0 8 0a4 4 0 1 0 -8 0 M11 -6a4 4 0 1 0 8 0a4 4 0 1 0 -8 0",
+  },
+  dharmaspokes: {
+    layout: "medallion",
+    motif:
+      "M-32 0a32 32 0 1 0 64 0a32 32 0 1 0 -64 0 M-27 0a27 27 0 1 0 54 0a27 27 0 1 0 -54 0 M-5 0a5 5 0 1 0 10 0a5 5 0 1 0 -10 0 M5 0h22m-32 0h-22M0 5v22m0 -32v-22 M4 4l15 15M-4 -4l-15 -15M4 -4l15 -15M-4 4l-15 15",
+  },
+  bodhileaf: {
+    layout: "diagonal",
+    motif:
+      "M0 -17q-17 -24 -32 -3q-12 22 15 33Q-3 20 3 34q0 -15 13 -24q24 -18 11 -32Q15 -34 0 -17z M2 28L0 -18l-6 -15 M1 7l-21 -15m21 9 17 -16",
+  },
+  leewater: {
+    layout: "diagonal",
+    motif:
+      "M-35 -30q20 0 26 12t15 19 M-30 -30q18 -4 24 11t16 18 M-36 0q3 25 37 25q29 -1 35 -25z M-32 2q10 -5 22 0t23 0t20 0 M-9 28h20",
+  },
+  aikidocircle: {
+    layout: "medallion",
+    motif:
+      "M-28 14A29 29 0 1 1 25 15 M-21 16A23 23 0 1 0 -12 -19 M-36 24h72m-58 5h40 M-17 25v4m24 -4v4",
+  },
   moonford: {
     layout: "medallion",
     motif:

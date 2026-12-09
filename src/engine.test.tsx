@@ -40,10 +40,19 @@ describe("ornamental library", () => {
     const classic = templates.filter((t) => templateEdition(t) === "classic");
     const proposed = templates.filter((t) => templateEdition(t) === "proposed");
     expect(new Set(templates.map((t) => t.id)).size).toBe(templates.length);
-    expect(classic).toHaveLength(114);
-    expect(proposed).toHaveLength(87);
-    expect(traditions).toHaveLength(29);
+    expect(classic).toHaveLength(123);
+    expect(proposed).toHaveLength(96);
+    expect(traditions).toHaveLength(38);
     const classicSizes: Record<string, number> = {
+      flowers: 1,
+      birdlife: 1,
+      wildscapes: 1,
+      wildmammals: 1,
+      catsdogs: 1,
+      christian: 1,
+      catholic: 1,
+      buddhist: 1,
+      martialarts: 1,
       chinesepoetry: 2,
       indianpoetry: 2,
       maturelove: 2,
@@ -66,6 +75,15 @@ describe("ornamental library", () => {
       absence: 4,
     };
     const proposedSizes: Record<string, number> = {
+      flowers: 1,
+      birdlife: 1,
+      wildscapes: 1,
+      wildmammals: 1,
+      catsdogs: 1,
+      christian: 1,
+      catholic: 1,
+      buddhist: 1,
+      martialarts: 1,
       chinesepoetry: 2,
       indianpoetry: 2,
       maturelove: 2,
@@ -168,6 +186,18 @@ describe("ornamental library", () => {
   });
 });
 describe("poem and font layout", () => {
+  it("moves the text and its reading guide together without changing pagination", () => {
+    const design = freshDesign("moonford");
+    const { inset, horizontalInset, pages } = layoutText(design);
+    const moved = { ...design, offsetX: -100, offsetY: 100 };
+    const svg = renderToStaticMarkup(<Composition design={moved} guides />);
+    const translation = `transform="translate(${24 - horizontalInset} ${inset - 24})"`;
+    expect(svg.split(translation)).toHaveLength(3);
+    expect(layoutText(moved).pages).toEqual(pages);
+    const { offsetX, offsetY, ...legacy } = moved;
+    expect(hydrateDesign(legacy)).toMatchObject({ offsetX: 0, offsetY: 0 });
+    expect(hydrateDesign(moved)).toMatchObject({ offsetX, offsetY });
+  });
   it("adjusts reading margins independently in every template and format", () => {
     for (const t of templates) {
       for (const format of ["square", "story", "portrait"] as const) {

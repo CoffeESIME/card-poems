@@ -101,6 +101,8 @@ export type Design = {
   author: string;
   font: "serif" | "japanese" | "arabic" | "sans" | "baskerville" | "lora";
   horizontalSpace: number;
+  offsetX: number;
+  offsetY: number;
   verticalSpace: number;
   titleSize: number;
   authorSize: number;
@@ -999,6 +1001,8 @@ export function freshDesign(template: TemplateId = "stars"): Design {
     font: "serif",
     fontSize: 47,
     horizontalSpace: 0,
+    offsetX: 0,
+    offsetY: 0,
     verticalSpace: 0,
     titleSize: 60,
     authorSize: 30,

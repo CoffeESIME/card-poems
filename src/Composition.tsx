@@ -142,6 +142,8 @@ export function Composition({
     unit = (100 * d.patternScale) / d.density;
   const textLayout = layoutText(d);
   const { inset, horizontalInset, readWidth, readHeight } = textLayout;
+  const blockX = (horizontalInset - 24) * d.offsetX / 100;
+  const blockY = (inset - 24) * d.offsetY / 100;
   const corners = [
     [m + 51, m + 51, 0],
     [w - m - 51, m + 51, 90],
@@ -987,6 +989,7 @@ export function Composition({
           direction={rtl ? "rtl" : "ltr"}
           style={{ unicodeBidi: "plaintext" }}
           clipPath={`url(#${id}-textClip)`}
+          transform={`translate(${blockX} ${blockY})`}
           onClick={onSelectText}
         >
           {d.title && (
@@ -1070,6 +1073,7 @@ export function Composition({
           <rect
             x={horizontalInset}
             y={inset}
+            transform={`translate(${blockX} ${blockY})`}
             width={readWidth}
             height={readHeight}
           />

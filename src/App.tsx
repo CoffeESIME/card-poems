@@ -1242,10 +1242,26 @@ export default function App() {
                 <Range
                   label="Posición vertical"
                   value={design.position}
-                  min={15}
-                  max={85}
+                  min={0}
+                  max={100}
                   unit="%"
                   onChange={(position) => update({ position })}
+                />
+                <Range
+                  label="Desplazar bloque horizontalmente"
+                  value={design.offsetX}
+                  min={-100}
+                  max={100}
+                  unit="%"
+                  onChange={(offsetX) => update({ offsetX })}
+                />
+                <Range
+                  label="Desplazar bloque verticalmente"
+                  value={design.offsetY}
+                  min={-100}
+                  max={100}
+                  unit="%"
+                  onChange={(offsetY) => update({ offsetY })}
                 />
                 <SectionLabel>ESPACIO, TÍTULO Y AUTORÍA</SectionLabel>
                 <Range
