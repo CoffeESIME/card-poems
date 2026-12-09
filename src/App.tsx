@@ -31,6 +31,7 @@ import {
 } from "lucide-react";
 import { Composition } from "./Composition";
 import { FrameHistory } from "./FrameHistory";
+import { StylePicker } from "./StylePicker";
 import { recordExport } from "./usage";
 import {
   changeTemplate,
@@ -658,11 +659,7 @@ export default function App() {
                   <small>Nuevas formas</small>
                 </button>
               </div>
-              <label className="tradition-select">Estilo y tradición
-                <select value={tradition} onChange={e => setTradition(e.target.value as Tradition)}>
-                  {traditions.map(t => <option key={t.id} value={t.id}>{t.label}</option>)}
-                </select>
-              </label>
+              <StylePicker value={tradition} onChange={setTradition} />
               <FrameHistory current={template} revision={usageRevision} onSelect={t => {
                 setDesign(d => changeTemplate(d, t)); setEdition(templateEdition(t)); setTradition(t.tradition);
               }} />
