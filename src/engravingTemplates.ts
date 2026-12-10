@@ -571,6 +571,137 @@ export const engravingTemplates = [
       "M-67 -18v43m15 -43v43m-30 -30h42m-42 15h42 M32 -18v43M18 -6h30m-30 16h30 M-32 34l-19 7m66 -7 -8 7 M76 22l31 -10",
     mark: "M-6 3h12m-9 -5h6",
   },
+  {
+    id: "vanitasskull",
+    tradition: "death",
+    name: "La calavera y la polilla",
+    description:
+      "Una calavera de frente, con una fisura en la sien. Una polilla se posa a un lado de la mandíbula.",
+    edition: "classic",
+    subtitle: "Memento mori",
+    palette: {
+      name: "Hueso y hollín",
+      paper: "#26272a",
+      ornament: "#e6d6b8",
+      detail: "#90785d",
+      ink: "#faf1df",
+    },
+    treatment: "vignette",
+    silhouette:
+      "M-39 -8C-40 -31 -26 -43 -5 -43C18 -44 35 -31 35 -9Q35 3 28 9L27 18 18 21 15 35Q0 43 -16 35L-20 21 -31 17 -31 8Q-39 1 -39 -8Z M-29 -8Q-28 6 -16 6Q-6 5 -7 -4Q-10 -13 -29 -8Z M5 -5Q2 6 14 6Q25 7 27 -9Q16 -13 5 -5Z M-1 3L-7 15 -1 13 4 15Z M56 18q-6 -17 -17 -18q0 13 13 20q-14 -4 -8 6l12 -4q6 13 15 11q1 -9 -10 -13q17 0 20 -10q-13 -2 -25 8z",
+    detail:
+      "M-17 23q16 7 32 0 M-12 25v7m6 -6v8m6 -8v9m6 -10v8m6 -10v7 M8 -40l-6 8 6 4 -9 8 M55 21l5 -6",
+    mark: "M-7 1q7 -6 14 0q-7 5 -14 0z",
+  },
+  {
+    id: "lasthourglass",
+    tradition: "death",
+    name: "La última arena",
+    description:
+      "Dos cámaras de vidrio se tocan en un cuello estrecho. Un hilo de arena cae sobre el montón inferior.",
+    edition: "classic",
+    subtitle: "Reloj de hueso",
+    palette: {
+      name: "Papel de estraza y bronce",
+      paper: "#ebdfc9",
+      ornament: "#574b40",
+      detail: "#a67636",
+      ink: "#372f29",
+    },
+    treatment: "folio",
+    silhouette:
+      "M-32 -38h64v5h-64z M-32 32h64v5h-64z M-29 -30h3v60h-3z M26 -30h3v60h-3z M-22 -31Q-20 -13 -4 -2Q-1 0 -4 3Q-22 16 -22 30h44Q21 15 4 3Q1 0 4 -2Q22 -16 22 -31z M-18 -27h36q-3 13 -18 23q-15 -10 -18 -23z M0 5q15 11 18 22h-36Q-15 15 0 5z",
+    detail: "M-12 -18h24L0 -6z M0 4v12 M-16 27l16 -9 16 9z M-100 36h56m86 0h50",
+    mark: "M-3 -4h6l-6 8h6z",
+  },
+  {
+    id: "gravecypress",
+    tradition: "death",
+    name: "Donde acaba el sendero",
+    description:
+      "Tres lápidas de distinta altura y un ciprés marcan el final de un sendero de grava.",
+    edition: "classic",
+    subtitle: "Camposanto",
+    palette: {
+      name: "Niebla y ciprés",
+      paper: "#dce3dc",
+      ornament: "#42564e",
+      detail: "#86958a",
+      ink: "#293930",
+    },
+    treatment: "panorama",
+    silhouette:
+      "M-113 31q16 -5 29 -5v-26q1 -15 13 -16q15 0 16 15v25l12 -1v-17q0 -10 9 -11q11 0 11 10v17l33 -1v-32q1 -15 16 -15q15 0 15 15v31l24 2 2 -21Q51 0 62 -17q-2 -10 9 -28q13 21 10 34q9 12 3 22l-9 6v9l38 9z",
+    detail:
+      "M-77 -2h14m-14 6h10 M18 -9h16m-14 5h12 M67 13l4 -31 M-9 30q-16 5 -25 8m33 -8 -12 8",
+    mark: "M-4 4V0a4 4 0 0 1 8 0v4z",
+  },
+  {
+    id: "reaperroad",
+    tradition: "death",
+    name: "La Parca en camino",
+    description:
+      "La capucha avanza de perfil. El manto se levanta entre dos zancadas y la hoja de la guadaña se curva por encima del camino.",
+    edition: "proposed",
+    subtitle: "Figura en marcha",
+    palette: {
+      name: "Luna de estaño",
+      paper: "#cdd4d4",
+      ornament: "#2c3340",
+      detail: "#758092",
+      ink: "#202735",
+    },
+    treatment: "panorama",
+    silhouette:
+      "M-43 -12q4 -22 20 -25q12 1 15 15l6 6 -11 4 -2 7 14 7 20 -7 3 4 -22 12 -17 -5 6 15 -10 -3 7 11 19 5 -2 5 -25 -4 -13 -16 -9 9 -16 9 -13 0 1 -5 11 -2 13 -15 -31 6q18 -16 25 -38z M13 38l16 -73 3 1 -16 73z M28 -35Q66 -48 98 -21Q66 -36 28 -28z",
+    detail:
+      "M-36 -17q5 -14 14 -15l7 8 -10 -2 -5 10z M-41 8l-11 12m20 -29 -8 26m17 -13 6 14 M-91 38l19 -2m80 5 16 -1m14 -4 20 -2",
+    mark: "M-6 2l9 -3m-4 6 7 -2",
+  },
+  {
+    id: "wakeembers",
+    tradition: "death",
+    name: "La vela recién apagada",
+    description:
+      "Una mecha negra asoma entre los pliegues de cera. El humo se deshace en dos vueltas sobre el plato del velorio.",
+    edition: "proposed",
+    subtitle: "Vigilia",
+    palette: {
+      name: "Ceniza y malva",
+      paper: "#312e36",
+      ornament: "#e1c9a9",
+      detail: "#bb96aa",
+      ink: "#f3e8db",
+    },
+    treatment: "folio",
+    silhouette:
+      "M-45 21q45 12 90 0q-4 12 -39 14h-12q-33 -3 -39 -14z M-18 20v-29q7 -7 14 -1t16 -2v31q-15 8 -30 1z M-2 -11l1 -8 3 1 -1 7z",
+    detail:
+      "M-14 -7v14q4 6 6 0v-7m14 -8v10 M0 -21q-15 -6 0 -13q13 -7 4 -12 M10 -23q10 -5 5 -10 M-69 33q19 4 33 1",
+    mark: "M-5 4q-5 -4 2 -6t1 -5",
+  },
+  {
+    id: "ferrylast",
+    tradition: "death",
+    name: "La barca de la otra orilla",
+    description:
+      "Una barca vacía lleva un óbolo en la proa. El remo atraviesa el casco y su reflejo queda roto en el agua.",
+    edition: "proposed",
+    subtitle: "Tránsito",
+    palette: {
+      name: "Río negro y cobre",
+      paper: "#222d36",
+      ornament: "#bda58c",
+      detail: "#e0b779",
+      ink: "#eee8de",
+    },
+    treatment: "vignette",
+    silhouette:
+      "M-98 -9Q-64 8 -9 5Q42 8 83 -10Q73 13 39 20Q-2 30 -55 17Q-82 10 -98 -9z M-34 -29l4 -2 82 54 7 2 11 12 -14 -3 -8 -8z M57 -16a7 7 0 1 0 14 0a7 7 0 1 0 -14 0z",
+    detail:
+      "M-77 1q57 28 137 0 M-88 28q23 5 42 2m14 3q13 3 37 1m5 -5 25 -2 M62 -16h4",
+    mark: "M-7 2q7 -4 14 -1",
+  },
 ] as const;
 
 export type EngravingId = (typeof engravingTemplates)[number]["id"];

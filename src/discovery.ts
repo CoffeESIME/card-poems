@@ -26,6 +26,7 @@ const themes: Record<Tradition, string[]> = {
   labor: ["Vida cotidiana", "Memoria colectiva"],
   leisure: ["Vida cotidiana"],
   dark: ["Ausencia"],
+  death: ["Ausencia", "Símbolos rituales"],
   satire: ["Crítica social", "Vida cotidiana"],
   romantic: ["Paisaje", "Intimidad"],
   mystic: ["Contemplación", "Intimidad"],

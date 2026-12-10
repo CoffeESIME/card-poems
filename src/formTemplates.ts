@@ -119,6 +119,12 @@ export const formTraditions = [
     region: "Bruce Lee, Jeet Kune Do y aikido",
     mark: "◌",
   },
+  {
+    id: "death",
+    label: "Muerte",
+    region: "Calaveras, la Parca, duelo y memoria",
+    mark: "☠",
+  },
 ] as const;
 
 export const formTemplates = [
