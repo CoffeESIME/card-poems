@@ -702,6 +702,138 @@ export const engravingTemplates = [
       "M-77 1q57 28 137 0 M-88 28q23 5 42 2m14 3q13 3 37 1m5 -5 25 -2 M62 -16h4",
     mark: "M-7 2q7 -4 14 -1",
   },
+  {
+    id: "sunshadow",
+    tradition: "time",
+    name: "La sombra de las horas",
+    description:
+      "Una aguja triangular proyecta su sombra sobre las horas grabadas en piedra.",
+    edition: "classic",
+    subtitle: "Reloj de sol",
+    palette: {
+      name: "Piedra y ámbar",
+      paper: "#efe2cc",
+      ornament: "#624b36",
+      detail: "#b27734",
+      ink: "#3e3026",
+    },
+    treatment: "folio",
+    silhouette:
+      "M-83 15a83 20 0 1 0 166 0a83 20 0 1 0 -166 0z M-77 15a77 16 0 1 1 154 0a77 16 0 1 1 -154 0z M-30 15L4 -38V15Z",
+    detail:
+      "M4 14L61 7 29 17Z M-67 15h11m-4 8 9 -3m16 8 6 -5m28 7v-6m30 4 -4 -5m28 0 -8 -3m20 -5h-9 M16 -32l7 -9m2 19 12 -5",
+    mark: "M-5 4l5 -8v8z",
+  },
+  {
+    id: "pendulumswing",
+    tradition: "time",
+    name: "Entre dos segundos",
+    description:
+      "Un péndulo de latón recorre un arco de pequeñas marcas sobre fondo azul.",
+    edition: "classic",
+    subtitle: "Péndulo",
+    palette: {
+      name: "Azul y latón",
+      paper: "#1e3040",
+      ornament: "#e2c684",
+      detail: "#93b4bf",
+      ink: "#f6efde",
+    },
+    treatment: "vignette",
+    silhouette:
+      "M-53 -38H53V-34H-53Z M-2 -35L25 12 29 10 2 -35Z M17 22a15 15 0 1 0 30 0a15 15 0 1 0 -30 0Z",
+    detail:
+      "M-57 9Q0 62 57 9 M-49 10l-6 7m20 2 -4 8m20 -1 -2 8M0 28v10 M48 10l6 7 M-2 -31l-25 42 M-38 21a10 10 0 1 0 20 0a10 10 0 1 0 -20 0",
+    mark: "M-5 3l5 -6 5 6",
+  },
+  {
+    id: "lunarcalendar",
+    tradition: "time",
+    name: "Un mes de luna",
+    description:
+      "Cinco fases de la luna trazan un calendario de luz de un extremo al otro del cielo.",
+    edition: "classic",
+    subtitle: "Ciclo lunar",
+    palette: {
+      name: "Tinta y nácar",
+      paper: "#242338",
+      ornament: "#e9dfcf",
+      detail: "#b9a8cd",
+      ink: "#faf2e6",
+    },
+    treatment: "panorama",
+    silhouette:
+      "M-93 -17a18 18 0 1 1 0 34q21 -17 0 -34z M-46 -19a19 19 0 0 1 0 38z M-21 0a21 21 0 1 0 42 0a21 21 0 1 0 -42 0z M46 -19a19 19 0 0 0 0 38z M93 -17a18 18 0 1 0 0 34q-21 -17 0 -34z",
+    detail:
+      "M-106 29h212 M-92 25v8m46 -8v8M0 24v10m46 -9v8m46 -8v8 M0 -28v-10m-5 5H5",
+    mark: "M-3 0a3 3 0 1 0 6 0a3 3 0 1 0 -6 0",
+  },
+  {
+    id: "treechronicle",
+    tradition: "time",
+    name: "Los años del árbol",
+    description:
+      "Los anillos de un tronco se estrechan alrededor de una grieta que llega hasta la corteza.",
+    edition: "proposed",
+    subtitle: "Memoria de la madera",
+    palette: {
+      name: "Nogal y resina",
+      paper: "#e6e4d5",
+      ornament: "#594637",
+      detail: "#cfa876",
+      ink: "#342e28",
+    },
+    treatment: "vignette",
+    silhouette:
+      "M-48 -3Q-51 -32 -21 -39Q11 -48 37 -29Q55 -12 45 16Q34 42 4 41Q-43 41 -48 -3Z",
+    detail:
+      "M-39 1C-43 -46 45 -42 38 2S-35 43 -39 1Z M-30 2C-35 -34 34 -31 29 3S-27 34 -30 2Z M-22 3C-25 -20 21 -23 20 1S-17 27 -22 3Z M-13 4C-15 -10 10 -12 10 3S-10 18 -13 4Z M-5 3l4 -1 M45 -14L17 -5 26 -4 10 1",
+    mark: "M-5 0q5 -6 10 0q-5 6 -10 0z",
+  },
+  {
+    id: "seasonbranch",
+    tradition: "time",
+    name: "De brote a hoja seca",
+    description:
+      "Una rama pasa del primer brote a las hojas abiertas y termina desnuda sobre el papel.",
+    edition: "proposed",
+    subtitle: "Las estaciones",
+    palette: {
+      name: "Salvia y cobre",
+      paper: "#e5e9dc",
+      ornament: "#3d5947",
+      detail: "#a45d36",
+      ink: "#283e32",
+    },
+    treatment: "panorama",
+    silhouette:
+      "M-115 18Q-55 5 0 -2T114 -17Q54 -3 0 1T-115 21Z M-83 13q-18 -9 -14 -22q13 1 14 22 M-56 7q-16 -31 -30 -31q3 26 30 31 M-39 4q14 -33 34 -34q-8 22 -34 34 M-25 3q14 24 39 21q-16 -24 -39 -21 M20 -4l14 -25 4 -3 -15 29 M57 -8l14 -20 12 -8 -12 12 -8 15 M80 -10l18 12 9 1 -9 -4 -13 -10",
+    detail:
+      "M30 11q15 -9 30 6q-16 9 -30 -6z M76 24q15 -6 23 1q-12 9 -23 -1z M-72 -12l17 18",
+    mark: "M-5 4q1 -8 10 -8q-1 8 -10 8z",
+  },
+  {
+    id: "growthwall",
+    tradition: "time",
+    name: "La pared de la infancia",
+    description:
+      "Las rayas a lápiz suben por el marco de una puerta. Al pie se quedó un par de zapatos pequeños.",
+    edition: "proposed",
+    subtitle: "Marcas de estatura",
+    palette: {
+      name: "Cal y lápiz",
+      paper: "#f2e8dc",
+      ornament: "#535155",
+      detail: "#a25b48",
+      ink: "#38363a",
+    },
+    treatment: "folio",
+    silhouette:
+      "M-40 -42h6v76h-6z M-24 14l12 -3 8 10 13 4q8 8 -2 9h-31z M15 10l13 -3 6 10 16 4q6 6 -1 9H16z M-85 36H88v2H-85z",
+    detail:
+      "M-58 -32h37m-31 9h14m-21 14h29m-22 11h17m-22 10h15 M-23 29H9m8 -4h32 M-12 20l8 -3m-4 7 8 -3m24 -5 8 -3m-4 7 8 -3",
+    mark: "M-6 0h12m-9 4h6",
+  },
 ] as const;
 
 export type EngravingId = (typeof engravingTemplates)[number]["id"];

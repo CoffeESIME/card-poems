@@ -125,6 +125,12 @@ export const formTraditions = [
     region: "Calaveras, la Parca, duelo y memoria",
     mark: "☠",
   },
+  {
+    id: "time",
+    label: "Tiempo",
+    region: "Paso del tiempo, relojes, ciclos, estaciones y memoria",
+    mark: "◷",
+  },
 ] as const;
 
 export const formTemplates = [

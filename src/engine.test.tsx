@@ -40,10 +40,11 @@ describe("ornamental library", () => {
     const classic = templates.filter((t) => templateEdition(t) === "classic");
     const proposed = templates.filter((t) => templateEdition(t) === "proposed");
     expect(new Set(templates.map((t) => t.id)).size).toBe(templates.length);
-    expect(classic).toHaveLength(135);
-    expect(proposed).toHaveLength(117);
-    expect(traditions).toHaveLength(39);
+    expect(classic).toHaveLength(138);
+    expect(proposed).toHaveLength(120);
+    expect(traditions).toHaveLength(40);
     const classicSizes: Record<string, number> = {
+      time: 3,
       death: 3,
       flowers: 2,
       birdlife: 2,
@@ -76,6 +77,7 @@ describe("ornamental library", () => {
       absence: 4,
     };
     const proposedSizes: Record<string, number> = {
+      time: 3,
       death: 3,
       flowers: 3,
       birdlife: 3,
